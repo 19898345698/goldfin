@@ -1,6 +1,15 @@
 {
-  "name": "goldfin",
-  "symbol": "gfn",
-  "description": "goldfin token",
-  "image": "https://raw.githubusercontent.com/19898345698/goldfin/main/logo.png"
+  "name": "BOJUNYIXIAO",
+  "symbol": "XZWYB",
+  "description": "BOJUNYIXIAO Token - 100M Supply, 9 Decimals",
+  "image": "https://raw.githubusercontent.com/19898345698/goldfin/main/bhyxlogo.png",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/19898345698/goldfin/main/bhyxlogo.png",
+        "type": "image/png"
+      }
+    ]
+  }
 }
